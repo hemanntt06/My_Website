@@ -1,0 +1,114 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Tell DeveloperSpace about your business and get a friendly recommendation for your website.">
+  <meta name="theme-color" content="#f8f7f3">
+  <title>Get your website | Contact DeveloperSpace</title>
+  <link rel="stylesheet" href="styles.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">D.</span>Developer<span class="brand-light">Space</span></a>
+    <button class="menu-toggle" aria-label="Open navigation" aria-expanded="false"><span></span><span></span></button>
+    <nav class="main-nav" aria-label="Main navigation">
+      <a href="index.html">Home</a><a href="work.html">Our work</a><a href="contact.html#contact-details">Get a quote</a><a href="services.html">Services</a><a href="about.html">About</a>
+      <a class="button button-small" href="contact.html" aria-current="page">Let’s talk <span>↗</span></a>
+    </nav>
+  </header>
+  <main>
+    <section class="page-hero wrap">
+      <p class="eyebrow">A good website starts with a good conversation</p>
+      <h1>Tell us what<br>you’re dreaming up.</h1>
+      <p>Share a few details and we’ll get back to you with a friendly recommendation. No pressure, no tech talk.</p>
+    </section>
+    <section class="wrap contact-layout">
+      <form class="contact-card" id="contact-form">
+        <h2>Let’s make it happen.</h2>
+        <p>We’re ready to help your business reach more people online.</p>
+        <div class="form-grid">
+          <div class="field"><label for="name">Your name *</label><input id="name" name="name" autocomplete="name" required></div>
+          <div class="field"><label for="business">Business name *</label><input id="business" name="business" autocomplete="organization" required></div>
+          <div class="field"><label for="email">Email address *</label><input id="email" name="email" type="email" autocomplete="email" required></div>
+          <div class="field"><label for="phone">Phone number</label><input id="phone" name="phone" type="tel" autocomplete="tel"></div>
+          <div class="field">
+            <label for="budget">Project scope</label>
+            <select id="budget" name="budget">
+              <option value="">Choose one</option>
+              <option>A few straightforward pages</option>
+              <option>More pages or animations</option>
+              <option>Database features or integrations</option>
+              <option>Not sure yet</option>
+            </select>
+          </div>
+          <div class="field">
+            <label for="package">Website type you’re considering</label>
+            <select id="package" name="package">
+              <option value="">Help me choose</option>
+              <option>Normal</option>
+              <option>Animated</option>
+              <option>Database</option>
+            </select>
+          </div>
+          <div class="field field-wide">
+            <label for="delivery-method">How would you like to send your enquiry?</label>
+            <select id="delivery-method" name="deliveryMethod" required>
+              <option value="">Choose email, WhatsApp, or both</option>
+              <option value="email">Email</option>
+              <option value="whatsapp">WhatsApp</option>
+              <option value="both">Email and WhatsApp</option>
+            </select>
+          </div>
+          <div class="field field-wide">
+            <label for="details">What does your business do, and what would you like your website to help with? *</label>
+            <textarea id="details" name="details" required placeholder="A few sentences is perfect..."></textarea>
+          </div>
+        </div>
+        <button class="button form-submit" type="submit">Prepare your enquiry <span>↗</span></button>
+        <p class="form-note" id="form-status" role="status" aria-live="polite">Choose where to send your enquiry. We’ll open the app when possible and provide a web option as a fallback.</p>
+      </form>
+      <aside class="contact-aside" id="contact-details">
+        <p class="eyebrow">Prefer a direct hello?</p>
+        <h2>We’re all ears.</h2>
+        <p>To know pricing, reach out to us. Tell us where you’re at and what you’re hoping to build, and we’ll help you figure out a good next step.</p>
+        <div class="contact-detail"><span>EMAIL</span><a href="mailto:developerspace6@gmail.com">developerspace6@gmail.com</a></div>
+        <div class="contact-detail"><span>PHONE</span><a href="tel:+919281231728">9281231728</a></div>
+        <div class="contact-actions" role="group" aria-label="Contact DeveloperSpace directly">
+          <a class="button button-small contact-action" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=developerspace6%40gmail.com" target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+            <span>Email us</span>
+          </a>
+          <a class="button button-small contact-action" href="https://wa.me/919281231728?text=Hi%20DeveloperSpace%2C%20I%27d%20like%20to%20ask%20about%20a%20website%20quote." target="_blank" rel="noopener noreferrer">
+            <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11.5a8.8 8.8 0 0 1-13 7.6L3.5 20l.9-3.9a8.8 8.8 0 1 1 16.1-4.6Z"/><path d="M8.3 7.8c-.3-.4-.7-.4-.9-.4-.2 0-.5 0-.7.3-.2.2-.9.9-.9 2.2s.9 2.6 1 2.8c.1.2 1.7 2.9 4.2 4 .6.2 1 .4 1.4.5.6.2 1.1.2 1.5.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.2l-.8 1c-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.3-.8-.7-1.3-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5z"/></svg>
+            <span>WhatsApp us</span>
+          </a>
+        </div>
+        <div class="quiz-card" id="recommend">
+          <h3>Not sure which website type?</h3>
+          <p>Tell us what you need and we’ll point you in the right direction.</p>
+          <label class="sr-only" for="package-quiz">What do you need most?</label>
+          <select id="package-quiz">
+            <option value="">What do you need most?</option>
+            <option value="normal">A clean, professional website</option>
+            <option value="animated">A website with animations</option>
+            <option value="database">A website connected to a database</option>
+          </select>
+          <div class="quiz-result" id="quiz-result" aria-live="polite"></div>
+        </div>
+      </aside>
+    </section>
+  </main>
+  <footer class="site-footer">
+    <div class="wrap footer-main">
+      <div><a class="brand brand-footer" href="index.html"><span class="brand-mark">D.</span>Developer<span class="brand-light">Space</span></a><p>Good websites for growing businesses.<br>Thoughtfully made, ready to grow.</p></div>
+      <div class="footer-links">
+        <div><strong>EXPLORE</strong><a href="work.html">Our work</a><a href="contact.html#contact-details">Get a quote</a><a href="services.html">Services</a></div>
+        <div><strong>THE STUDIO</strong><a href="about.html">About us</a><a href="contact.html">Get in touch</a><a href="mailto:developerspace6@gmail.com">Email us</a></div>
+      </div>
+    </div>
+    <div class="wrap footer-bottom"><span>© <span data-year></span> DeveloperSpace. Made with care.</span><span>Helping you reach more people online. <b>✳</b></span></div>
+  </footer>
+</body>
+</html>

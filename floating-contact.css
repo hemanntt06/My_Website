@@ -1,0 +1,11 @@
+.floating-contact{position:fixed;right:clamp(14px,2vw,24px);bottom:clamp(14px,2vw,24px);z-index:50;display:flex;flex-direction:column;gap:12px;pointer-events:none}
+.floating-contact-link{width:54px;height:54px;border-radius:50%;display:grid;place-items:center;color:#fff;box-shadow:0 5px 16px rgba(23,43,41,.22);transition:transform .2s,box-shadow .2s,background-color .2s;pointer-events:auto}
+.floating-contact-link:hover{transform:translateY(-3px);box-shadow:0 8px 20px rgba(23,43,41,.28)}
+.floating-contact-link:focus-visible{outline:3px solid var(--ink,#172b29);outline-offset:3px}
+.floating-contact-link svg{width:25px;height:25px;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.floating-contact-email{background:var(--coral,#e9684f)}
+.floating-contact-email:hover{background:var(--coral-dark,#d95138)}
+.floating-contact-whatsapp{background:#25d366}
+.floating-contact-whatsapp:hover{background:#1da851}
+@media(max-width:600px){.floating-contact{right:max(12px,env(safe-area-inset-right));bottom:max(12px,env(safe-area-inset-bottom));gap:10px}.floating-contact-link{width:48px;height:48px}.floating-contact-link svg{width:23px;height:23px}}
+@media(prefers-reduced-motion:reduce){.floating-contact-link{transition:none}}
