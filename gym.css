@@ -1,0 +1,36 @@
+:root {
+  --ink: #202c29;
+  --muted: #65756e;
+  --green: #477a60;
+  --green-dark: #1d392f;
+  --mint: #e5eee6;
+  --paper: #f5f6f2;
+  --white: #fff;
+  --line: #e1e8e1;
+  --peach: #f1dfd1;
+}
+.topline { color: #e9f1e9; background: #1d392f; }
+.topline span { color: #c9e39b; }
+.brand-mark { border-radius: 12px; background: #477a60; }
+.hero-photo { border-radius: 20px 20px 45% 45%; }
+.sun-shape { background: #e2e8d4; }
+.float-card svg, .trust-item .highlight-icon { color: var(--green); }
+.trust-item .highlight-icon { flex: 0 0 auto; width: 22px; text-align: center; font-size: 20px; font-weight: 700; }
+.service-icon { color: #477a60; background: #e5eee6; }
+.service-card:nth-child(2) .service-icon { color: #b46a43; background: #f7e9dd; }
+.service-card:nth-child(3) .service-icon { color: #6379a0; background: #e9edf5; }
+.service-card:nth-child(4) .service-icon { color: #8d6a9c; background: #f0eaf3; }
+.timing-section { background: #fafbf8; }
+.membership-card { min-height: 165px; }
+.membership-card strong { font-family: var(--display); font-size: 18px; }
+.contact-section, .experience { background: #e5eee6; }
+.review-panel { background: #eaf0e4; }
+.booking { background: #1d392f; }
+.booking .button { background: #477a60; }
+.booking .button:hover { background: #355d49; }
+.booking-form .button { color: #fff; }
+footer { background: #183229; }
+footer a:hover { color: #c9e39b; }
+@media (max-width: 680px) {
+  .trust-item .highlight-icon { width: 19px; font-size: 18px; }
+}
