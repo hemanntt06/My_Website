@@ -2,9 +2,13 @@
 
 A responsive, multi-page marketing website for a small-business web design studio. It uses plain HTML, CSS, and JavaScript; there is no build step or package installation.
 
+## Workspace app
+
+Open `App/app.html` to use the responsive PWA workspace. It includes an admin/client role switch, project delivery tracking, client records, proposals, a lead pipeline, team management, and installable desktop/mobile behavior. Demo changes are stored in browser `localStorage`; authentication, database storage, invoicing, and server-side email delivery are not included in the static demo.
+
 ## Run it
 
-Open `index.html` in a browser, or serve this folder with any static web server. The site can be deployed to Netlify, Vercel, GitHub Pages, or a regular web host. Keep the HTML, CSS, and JavaScript files together.
+Open `index.html` in a browser, or serve this folder with any static web server. The site can be deployed to Netlify, Vercel, GitHub Pages, or a regular web host. Preserve the folder structure so each page can load its relative assets.
 
 ## Make it yours
 
@@ -17,9 +21,9 @@ Open `index.html` in a browser, or serve this folder with any static web server.
 
 ## Contact form
 
-The contact form validates required fields in the browser and opens a pre-filled email to `developerspace@gmail.com`. This works without a server, but depends on the visitor having an email app configured; the page displays the email address as a fallback.
+Fixed WhatsApp and email icon buttons appear at the bottom-right of every page, including the sample demo pages. The floating email icon opens a Gmail compose window addressed to DeveloperSpace, avoiding reliance on the visitor having a mail app configured. The contact form also offers a `mailto:` option for the visitor’s default email app, Gmail in the browser, WhatsApp, or both. Each draft includes their selected website type and project scope. The `wa.me` link opens WhatsApp when available or its web flow otherwise. Visitors must review and press Send; a static website cannot send messages in the background.
 
-For direct form delivery, connect the form to a trusted form service or your own serverless function. In `script.js`, replace the `mailto:` submit handler with a `fetch()` request to that endpoint, and show success or error status only after receiving its response. Configure the destination address in that service; do not put email credentials or secret API keys in browser code.
+For automatic email delivery, connect the form to your own serverless function or a form service. Automatic WhatsApp delivery requires a WhatsApp Business API integration. Keep credentials and secret API keys on the server, never in browser code.
 
 ## Notes
 

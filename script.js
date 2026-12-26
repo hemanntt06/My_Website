@@ -1,18 +1,19 @@
 const projects = [
-  {id:"juniper-moss",name:"Juniper & Moss",industry:"Florist & gift shop",type:"Retail",template:"florist",headline:"Flowers for the moments that matter.",intro:"Thoughtful seasonal bouquets, made by hand and ready to brighten your day.",items:["Everyday bouquets|A little something beautiful for any day.","Wedding flowers|Personal flowers for your big day.","Gifts & plants|Find a thoughtful gift that keeps on growing."],challenge:"A neighborhood flower shop needed a way to show its bouquets and wedding work online.",solution:"A warm, image-led storefront makes it easy to browse collections and ask about flowers.",result:"Fresh",resultLabel:"seasonal collections",metric2:"Easy",metric2Label:"bouquet enquiries",metric3:"Mobile",metric3Label:"ready for every screen"},
-  {id:"northstar-fitness",name:"Northstar Fitness",industry:"Personal training studio",type:"Wellness",template:"fitness",headline:"Find your strength. Feel like yourself.",intro:"Personal training and small group classes that meet you where you are.",items:["Personal training|One-to-one coaching built around your goals.","Small group classes|Friendly classes, focused coaching.","Your first session|Start with a plan that feels right for you."],challenge:"The studio needed to explain its coaching and make trial sessions easier to book.",solution:"A focused fitness landing page puts the training options and next step up front.",result:"Stronger",resultLabel:"class discovery",metric2:"Simple",metric2Label:"trial session booking",metric3:"Mobile",metric3Label:"ready for every screen"},
-  {id:"little-oak-cafe",name:"Little Oak Café",industry:"Independent café",type:"Food & drink",template:"cafe",headline:"Your neighborhood coffee, and then some.",intro:"Good coffee, warm pastries, and a seat waiting for you.",items:["Coffee & tea|Your everyday favorites, made with care.","Fresh from the oven|Small-batch bakes, made each morning.","Come on in|Find us, check today’s hours, and say hello."],challenge:"Visitors needed an easy way to find the menu, opening hours, and location.",solution:"A welcoming café site puts the menu and practical visit details in one easy-to-find place.",result:"Fresh",resultLabel:"menu highlights",metric2:"Clear",metric2Label:"opening hours",metric3:"Mobile",metric3Label:"ready for every screen"},
-  {id:"brightpath-accounting",name:"Brightpath Accounting",industry:"Local accounting firm",type:"Professional",template:"accounting",headline:"Clear numbers. Confident next steps.",intro:"Friendly accounting support for small businesses ready to grow.",items:["Bookkeeping|Stay on top of your numbers without the overwhelm.","Tax support|Know what’s due and what to expect.","Business advice|Make your next move with confidence."],challenge:"The firm needed to explain its services without confusing first-time business owners.",solution:"A clear professional layout organizes services, helpful resources, and introductory enquiries.",result:"Clear",resultLabel:"service information",metric2:"Useful",metric2Label:"business resources",metric3:"Mobile",metric3Label:"ready for every screen"},
-  {id:"summit-convention",name:"Summit Convention",industry:"Business convention",type:"Events",template:"convention",headline:"Ideas worth travelling for.",intro:"Meet the people shaping what comes next at this year’s Summit Convention.",items:["Keynote stage|Big ideas from people making a difference.","Hands-on sessions|Practical conversations and fresh perspectives.","Meet your community|Make new connections across the industry."],challenge:"An annual convention needed one clear destination for its program, speakers, venue, and registration details.",solution:"An event-first landing page brings the schedule and essential attendee information together.",result:"One",resultLabel:"clear event destination",metric2:"Easy",metric2Label:"schedule browsing",metric3:"Ready",metric3Label:"for attendee updates"},
-  {id:"iron-harbor-gym",name:"Iron Harbor Gym",industry:"Strength and conditioning gym",type:"Fitness",template:"gym",headline:"Put in the work. Find your edge.",intro:"Strength training, conditioning, and coaching for every level.",items:["Open gym|Room to train on your schedule.","Coached sessions|Good coaching and a plan you can follow.","New members|Get a feel for the space before you join."],challenge:"A neighborhood gym wanted to show what makes its training community different and help new members get started.",solution:"A bold gym homepage highlights training options, coaching, and a simple first-visit path.",result:"Strong",resultLabel:"training focus",metric2:"Clear",metric2Label:"membership options",metric3:"Easy",metric3Label:"first-visit info"},
-  {id:"harborview-hospital",name:"Harborview Hospital",industry:"Community hospital",type:"Healthcare",template:"hospital",headline:"Care for every part of your journey.",intro:"Find the right department, plan a visit, and get connected with our care team.",items:["Find a department|Explore care services and specialties.","Plan your visit|Directions, visiting guidance, and what to bring.","Patient support|Helpful information for patients and families."],challenge:"Patients and families needed a simpler way to find departments, visiting information, and care resources.",solution:"A calm hospital homepage prioritizes service discovery, visit planning, and patient support.",result:"Clear",resultLabel:"care navigation",metric2:"Simple",metric2Label:"visit planning",metric3:"Helpful",metric3Label:"patient resources"},
-  {id:"cedar-family-clinic",name:"Cedar Family Clinic",industry:"Family medical clinic",type:"Healthcare",template:"clinic",headline:"A familiar face for your health.",intro:"Practical, thoughtful care for you and your family, close to home.",items:["Family medicine|Everyday care through every stage of life.","Wellness visits|Make time for prevention and check-ins.","Clinic information|Know our hours, location, and how to reach us."],challenge:"A local clinic wanted patients to find its services, hours, and appointment contact without friction.",solution:"A friendly clinic layout gives appointment guidance and essential details a clear place.",result:"Clear",resultLabel:"clinic information",metric2:"Easy",metric2Label:"appointment enquiries",metric3:"Local",metric3Label:"care discovery"},
-  {id:"northside-hardware",name:"Northside Hardware Supply",industry:"Independent hardware supplier",type:"Retail",template:"hardware",headline:"The right gear for getting it done.",intro:"Tools, materials, and straight-up helpful advice for your next project.",items:["Tools & equipment|Reliable gear for everyday jobs and big builds.","Building supplies|The essentials for repairs, updates, and new projects.","Ask our team|Get help finding the right product for the job."],challenge:"A small hardware supplier needed to showcase product categories and make it easy to request help or a quote.",solution:"A practical catalog-style site organizes key departments and puts contact options within easy reach.",result:"Organized",resultLabel:"product categories",metric2:"Simple",metric2Label:"quote enquiries",metric3:"Useful",metric3Label:"store information"}
+  {id:"juniper-moss",name:"Juniper & Moss",industry:"Florist & gift shop",type:"Retail",template:"florist",image:"https://images.unsplash.com/photo-1490750967868-88aa4486c946?auto=format&fit=crop&w=1200&q=85",headline:"Flowers for the moments that matter.",intro:"Thoughtful seasonal bouquets, made by hand and ready to brighten your day.",items:["Everyday bouquets|A little something beautiful for any day.","Wedding flowers|Personal flowers for your big day.","Gifts & plants|Find a thoughtful gift that keeps on growing."],challenge:"A neighborhood flower shop needed a way to show its bouquets and wedding work online.",solution:"A warm, image-led storefront makes it easy to browse collections and ask about flowers.",result:"Fresh",resultLabel:"seasonal collections",metric2:"Easy",metric2Label:"bouquet enquiries",metric3:"Mobile",metric3Label:"ready for every screen"},
+  {id:"northstar-fitness",name:"Northstar Fitness",industry:"Personal training studio",type:"Wellness",template:"fitness",image:"https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85",headline:"Find your strength. Feel like yourself.",intro:"Personal training and small group classes that meet you where you are.",items:["Personal training|One-to-one coaching built around your goals.","Small group classes|Friendly classes, focused coaching.","Your first session|Start with a plan that feels right for you."],challenge:"The studio needed to explain its coaching and make trial sessions easier to book.",solution:"A focused fitness landing page puts the training options and next step up front.",result:"Stronger",resultLabel:"class discovery",metric2:"Simple",metric2Label:"trial session booking",metric3:"Mobile",metric3Label:"ready for every screen"},
+  {id:"little-oak-cafe",name:"Little Oak Café",industry:"Independent café",type:"Food & drink",template:"cafe",image:"https://images.unsplash.com/photo-1554118811-1e0d58224f24?auto=format&fit=crop&w=1200&q=85",headline:"Your neighborhood coffee, and then some.",intro:"Good coffee, warm pastries, and a seat waiting for you.",items:["Coffee & tea|Your everyday favorites, made with care.","Fresh from the oven|Small-batch bakes, made each morning.","Come on in|Find us, check today’s hours, and say hello."],challenge:"Visitors needed an easy way to find the menu, opening hours, and location.",solution:"A welcoming café site puts the menu and practical visit details in one easy-to-find place.",result:"Fresh",resultLabel:"menu highlights",metric2:"Clear",metric2Label:"opening hours",metric3:"Mobile",metric3Label:"ready for every screen"},
+  {id:"brightpath-accounting",name:"Brightpath Accounting",industry:"Local accounting firm",type:"Professional",template:"accounting",image:"https://images.unsplash.com/photo-1554224155-6726b3ff858f?auto=format&fit=crop&w=1200&q=85",headline:"Clear numbers. Confident next steps.",intro:"Friendly accounting support for small businesses ready to grow.",items:["Bookkeeping|Stay on top of your numbers without the overwhelm.","Tax support|Know what’s due and what to expect.","Business advice|Make your next move with confidence."],challenge:"The firm needed to explain its services without confusing first-time business owners.",solution:"A clear professional layout organizes services, helpful resources, and introductory enquiries.",result:"Clear",resultLabel:"service information",metric2:"Useful",metric2Label:"business resources",metric3:"Mobile",metric3Label:"ready for every screen"},
+  {id:"summit-convention",name:"Summit Convention",industry:"Business convention",type:"Events",template:"convention",image:"https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=85",headline:"Ideas worth travelling for.",intro:"Meet the people shaping what comes next at this year’s Summit Convention.",items:["Keynote stage|Big ideas from people making a difference.","Hands-on sessions|Practical conversations and fresh perspectives.","Meet your community|Make new connections across the industry."],challenge:"An annual convention needed one clear destination for its program, speakers, venue, and registration details.",solution:"An event-first landing page brings the schedule and essential attendee information together.",result:"One",resultLabel:"clear event destination",metric2:"Easy",metric2Label:"schedule browsing",metric3:"Ready",metric3Label:"for attendee updates"},
+  {id:"iron-harbor-gym",name:"Iron Harbor Gym",industry:"Strength and conditioning gym",type:"Fitness",template:"gym",image:"https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85",headline:"Put in the work. Find your edge.",intro:"Strength training, conditioning, and coaching for every level.",items:["Open gym|Room to train on your schedule.","Coached sessions|Good coaching and a plan you can follow.","New members|Get a feel for the space before you join."],challenge:"A neighborhood gym wanted to show what makes its training community different and help new members get started.",solution:"A bold gym homepage highlights training options, coaching, and a simple first-visit path.",result:"Strong",resultLabel:"training focus",metric2:"Clear",metric2Label:"membership options",metric3:"Easy",metric3Label:"first-visit info"},
+  {id:"harborview-hospital",name:"Harborview Hospital",industry:"Community hospital",type:"Healthcare",template:"hospital",image:"https://images.unsplash.com/photo-1586773860418-d37222d8fce3?auto=format&fit=crop&w=1200&q=85",headline:"Care for every part of your journey.",intro:"Find the right department, plan a visit, and get connected with our care team.",items:["Find a department|Explore care services and specialties.","Plan your visit|Directions, visiting guidance, and what to bring.","Patient support|Helpful information for patients and families."],challenge:"Patients and families needed a simpler way to find departments, visiting information, and care resources.",solution:"A calm hospital homepage prioritizes service discovery, visit planning, and patient support.",result:"Clear",resultLabel:"care navigation",metric2:"Simple",metric2Label:"visit planning",metric3:"Helpful",metric3Label:"patient resources"},
+  {id:"cedar-family-clinic",name:"Cedar Family Clinic",industry:"Family medical clinic",type:"Healthcare",template:"clinic",image:"https://images.unsplash.com/photo-1576091160399-112ba8d25d1d?auto=format&fit=crop&w=1200&q=85",headline:"A familiar face for your health.",intro:"Practical, thoughtful care for you and your family, close to home.",items:["Family medicine|Everyday care through every stage of life.","Wellness visits|Make time for prevention and check-ins.","Clinic information|Know our hours, location, and how to reach us."],challenge:"A local clinic wanted patients to find its services, hours, and appointment contact without friction.",solution:"A friendly clinic layout gives appointment guidance and essential details a clear place.",result:"Clear",resultLabel:"clinic information",metric2:"Easy",metric2Label:"appointment enquiries",metric3:"Local",metric3Label:"care discovery"},
+  {id:"northside-hardware",name:"Northside Hardware Supply",industry:"Independent hardware supplier",type:"Retail",template:"hardware",image:"https://images.unsplash.com/photo-1530124566582-a618bc2615dc?auto=format&fit=crop&w=1200&q=85",headline:"The right gear for getting it done.",intro:"Tools, materials, and straight-up helpful advice for your next project.",items:["Tools & equipment|Reliable gear for everyday jobs and big builds.","Building supplies|The essentials for repairs, updates, and new projects.","Ask our team|Get help finding the right product for the job."],challenge:"A small hardware supplier needed to showcase product categories and make it easy to request help or a quote.",solution:"A practical catalog-style site organizes key departments and puts contact options within easy reach.",result:"Organized",resultLabel:"product categories",metric2:"Simple",metric2Label:"quote enquiries",metric3:"Useful",metric3Label:"store information"}
 ];
 
 const homepageFeatured = [
   {
     name: "Convention Hall",
+    category: "Convention",
     industry: "Events & celebrations",
     type: "Events",
     image: "https://images.unsplash.com/photo-1519167758481-83f550bb49b3?auto=format&fit=crop&w=1200&q=85",
@@ -20,6 +21,7 @@ const homepageFeatured = [
   },
   {
     name: "Dental Clinic",
+    category: "Dental",
     industry: "Dental care",
     type: "Healthcare",
     image: "Dental_clinic/dental_smile.jpg",
@@ -27,19 +29,32 @@ const homepageFeatured = [
   },
   {
     name: "Gym",
+    category: "Gym",
     industry: "Fitness & training",
     type: "Fitness",
     image: "https://images.unsplash.com/photo-1534438327276-14e5300c3a48?auto=format&fit=crop&w=1200&q=85",
-    demoUrl: "Gym/gym.html"
+    demoUrl: "Gym/index.html"
   },
   projects[3]
 ];
+const projectCategories = {
+  florist: "Florist",
+  fitness: "Fitness",
+  cafe: "Cafe",
+  accounting: "Accounting",
+  convention: "Convention",
+  gym: "Gym",
+  hospital: "Hospital",
+  clinic: "Clinic",
+  hardware: "Hardware"
+};
 const cardMarkup = (project) => {
   const demoUrl = project.demoUrl || `demo.html?project=${encodeURIComponent(project.id)}`;
   const cardUrl = project.demoUrl || `case-study.html?project=${encodeURIComponent(project.id)}`;
-  const cardLabel = project.demoUrl ? `View ${project.name} website demo` : `View ${project.name} case study`;
+  const category = project.category || projectCategories[project.template] || project.type;
+  const cardLabel = project.demoUrl ? `View ${category} website demo` : `View ${category} case study`;
   const cardClass = project.demoUrl ? "project-card project-card-demo" : "project-card";
-  return `<article class="${cardClass}"><a class="project-image-link" href="${cardUrl}" aria-label="${cardLabel}"><div class="project-image" role="img" aria-label="${project.name} website preview" style="background-image:url('${project.image}')"></div></a><div class="project-meta"><div><h3><a href="${cardUrl}">${project.name}</a></h3><p>${project.industry}</p><a class="project-live" href="${demoUrl}">View demo ↗</a></div><p class="project-type">${project.type}</p></div></article>`;
+  return `<article class="${cardClass}"><a class="project-image-link" href="${cardUrl}" aria-label="${cardLabel}"><div class="project-image" role="img" aria-label="${category} website preview" style="background-image:url('${project.image}')"></div></a><div class="project-meta"><div><h3><a href="${cardUrl}">${category}</a></h3><p>${project.industry}</p><a class="project-live" href="${demoUrl}">View demo ↗</a></div><p class="project-type">${project.type}</p></div></article>`;
 };
 document.querySelectorAll("[data-project-grid]").forEach((grid) => {
   const items = grid.dataset.projectGrid === "featured" ? homepageFeatured : projects;
@@ -135,10 +150,43 @@ contactForm?.addEventListener("submit", (event) => {
     "Project details:",
     data.get("details")
   ].join("\n");
-  const mailto = `mailto:developerspace@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const mailto = `mailto:developerspace6@gmail.com?subject=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const gmailWeb = `https://mail.google.com/mail/?view=cm&fs=1&to=${encodeURIComponent("developerspace6@gmail.com")}&su=${encodeURIComponent(subject)}&body=${encodeURIComponent(body)}`;
+  const whatsapp = `https://wa.me/919281231728?text=${encodeURIComponent(`${subject}\n\n${body}`)}`;
+  const emailIcon = '<svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>';
+  const whatsappIcon = '<svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11.5a8.8 8.8 0 0 1-13 7.6L3.5 20l.9-3.9a8.8 8.8 0 1 1 16.1-4.6Z"/><path d="M8.3 7.8c-.3-.4-.7-.4-.9-.4-.2 0-.5 0-.7.3-.2.2-.9.9-.9 2.2s.9 2.6 1 2.8c.1.2 1.7 2.9 4.2 4 .6.2 1 .4 1.4.5.6.2 1.1.2 1.5.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.2l-.8 1c-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.3-.8-.7-1.3-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5z"/></svg>';
+  const deliveryMethods = {
+    email: [
+      { label: "Open email app", href: mailto, icon: emailIcon },
+      { label: "Open Gmail in browser", href: gmailWeb, icon: emailIcon }
+    ],
+    whatsapp: [{ label: "Open WhatsApp app or web", href: whatsapp, icon: whatsappIcon }],
+    both: [
+      { label: "Open email app", href: mailto, icon: emailIcon },
+      { label: "Open Gmail in browser", href: gmailWeb, icon: emailIcon },
+      { label: "Open WhatsApp app or web", href: whatsapp, icon: whatsappIcon }
+    ]
+  };
+  const selectedMethod = data.get("deliveryMethod");
+  const actions = deliveryMethods[selectedMethod];
   const status = document.querySelector("#form-status");
-  status.textContent = "Your email app is opening with your enquiry. If it doesn’t, email developerspace@gmail.com.";
-  window.location.href = mailto;
+  if (!actions) {
+    status.textContent = "Please choose email, WhatsApp, or both.";
+    document.querySelector("#delivery-method")?.focus();
+    return;
+  }
+  status.textContent = "Your enquiry is ready. Choose an option below; check the draft and press Send in the app or website.";
+  status.append(document.createElement("br"));
+  actions.forEach((action, index) => {
+    const link = document.createElement("a");
+    link.className = "button button-small";
+    link.href = action.href;
+    link.target = "_blank";
+    link.rel = "noopener noreferrer";
+    link.innerHTML = `${action.icon}<span>${action.label}</span>`;
+    status.append(link);
+    if (index < actions.length - 1) status.append(document.createTextNode(" "));
+  });
 });
 
 const quiz = document.querySelector("#package-quiz");
@@ -158,3 +206,19 @@ if (packageSelect && params.has("package")) {
   const packageName = {Normal:"Normal", Animated:"Animated", Database:"Database"}[params.get("package")];
   if (packageName) packageSelect.value = packageName;
 }
+
+(() => {
+  if (document.querySelector(".floating-contact")) return;
+  const contactLinks = document.createElement("div");
+  contactLinks.className = "floating-contact";
+  contactLinks.setAttribute("role", "group");
+  contactLinks.setAttribute("aria-label", "Quick contact links");
+  contactLinks.innerHTML = `
+    <a class="floating-contact-link floating-contact-email" href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=developerspace6%40gmail.com" target="_blank" rel="noopener noreferrer" aria-label="Email DeveloperSpace" title="Email DeveloperSpace">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="m4 7 8 6 8-6"/></svg>
+    </a>
+    <a class="floating-contact-link floating-contact-whatsapp" href="https://wa.me/919281231728" target="_blank" rel="noopener noreferrer" aria-label="Chat with DeveloperSpace on WhatsApp" title="Chat on WhatsApp">
+      <svg aria-hidden="true" viewBox="0 0 24 24"><path d="M20.5 11.5a8.8 8.8 0 0 1-13 7.6L3.5 20l.9-3.9a8.8 8.8 0 1 1 16.1-4.6Z"/><path d="M8.3 7.8c-.3-.4-.7-.4-.9-.4-.2 0-.5 0-.7.3-.2.2-.9.9-.9 2.2s.9 2.6 1 2.8c.1.2 1.7 2.9 4.2 4 .6.2 1 .4 1.4.5.6.2 1.1.2 1.5.1.5-.1 1.6-.7 1.8-1.3.2-.6.2-1.1.1-1.2-.1-.1-.2-.2-.5-.3l-1.7-.8c-.2-.1-.4-.1-.6.2l-.8 1c-.2.2-.3.2-.6.1-.3-.1-1.2-.4-2.2-1.3-.8-.7-1.3-1.6-1.5-1.9-.2-.3 0-.4.1-.6l.5-.6c.2-.2.2-.3.3-.5.1-.2 0-.4 0-.5z"/></svg>
+    </a>`;
+  document.body.append(contactLinks);
+})();

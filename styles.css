@@ -1,4 +1,7 @@
 @import url('https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=DM+Serif+Display:ital@0;1&display=swap');
+@import url('floating-contact.css');
+.contact-actions{display:flex;flex-wrap:wrap;gap:8px;margin-top:18px}.contact-actions .button{display:inline-flex;align-items:center;gap:7px}.contact-actions svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
+.form-note .button{display:inline-flex;align-items:center;gap:7px;margin:6px 6px 0 0}.form-note .button svg{width:16px;height:16px;flex:none;fill:none;stroke:currentColor;stroke-width:1.8;stroke-linecap:round;stroke-linejoin:round}
 .project-card-demo .project-image:after{content:'OPEN WEBSITE DEMO ↗'}
 
 :root{--ink:#172b29;--muted:#65716c;--paper:#f8f7f3;--white:#fff;--line:#e4e6df;--coral:#f3694e;--coral-dark:#d94f36;--lime:#d8e681;--teal:#234641;--serif:'DM Serif Display',Georgia,serif;--sans:'DM Sans',Arial,sans-serif;--wrap:1160px}
